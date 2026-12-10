@@ -1,0 +1,209 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f6f9;
+  color: #172b4d;
+}
+
+a {
+  color: inherit;
+}
+
+.navbar {
+  background-color: #142b45;
+  color: white;
+  padding: 20px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.brand {
+  font-size: 22px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.navbar nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.navbar nav a {
+  color: #d3deeb;
+  text-decoration: none;
+  padding-bottom: 5px;
+}
+
+.navbar nav a.active,
+.navbar nav a:hover {
+  color: white;
+  border-bottom: 2px solid #70b7ff;
+}
+
+.explorer {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 35px 24px;
+}
+
+.explorer-heading {
+  margin-bottom: 30px;
+}
+
+.explorer-heading h1 {
+  font-size: 36px;
+  margin: 0 0 10px;
+}
+
+.explorer-heading p {
+  color: #64748b;
+  font-size: 17px;
+  margin: 0;
+}
+
+.explorer-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.explorer-filters input,
+.explorer-filters select {
+  padding: 13px 16px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background-color: white;
+  font-size: 15px;
+  color: #172b4d;
+}
+
+.explorer-filters input {
+  flex: 1;
+  min-width: 220px;
+}
+
+.explorer-filters select {
+  min-width: 190px;
+}
+
+.reset-button {
+  background-color: #142b45;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 13px 20px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.reset-button:hover {
+  background-color: #284b70;
+}
+
+.results-count {
+  color: #64748b;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.country-grid {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fill,
+    minmax(230px, 1fr)
+  );
+  gap: 24px;
+}
+
+.country-card {
+  display: block;
+  background-color: white;
+  border-radius: 12px;
+  overflow: hidden;
+  text-decoration: none;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.country-card:hover,
+.country-card:focus-visible {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.country-card img {
+  display: block;
+  width: 100%;
+  height: 155px;
+  object-fit: contain;
+  background-color: #edf1f5;
+}
+
+.country-card-content {
+  padding: 18px;
+}
+
+.country-card-content h2 {
+  font-size: 18px;
+  margin: 0 0 8px;
+}
+
+.country-card-content p {
+  color: #64748b;
+  font-size: 14px;
+  margin: 0;
+}
+
+.error-message {
+  color: #b91c1c;
+  background-color: #fee2e2;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .explorer-heading h1 {
+    font-size: 28px;
+  }
+
+  .explorer-filters {
+    flex-direction: column;
+  }
+
+  .explorer-filters input,
+  .explorer-filters select {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .country-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .country-card img {
+    height: 110px;
+  }
+
+  .country-card-content {
+    padding: 12px;
+  }
+
+  .country-card-content h2 {
+    font-size: 15px;
+  }
+}
