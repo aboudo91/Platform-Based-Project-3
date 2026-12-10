@@ -102,6 +102,7 @@ export default function CountryExplorer() {
               <Link
                 key={country.cca3}
                 to={`/country/${country.cca3}`}
+                state={{ country }}
                 className="country-card"
               >
                 <img

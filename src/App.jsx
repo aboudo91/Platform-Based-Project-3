@@ -3,11 +3,11 @@ import {
   Routes,
   Route,
   NavLink,
-  Link,
-  useParams
+  Link
 } from "react-router-dom";
 import CountryExplorer from "./pages/CountryExplorer.jsx";
 import CountryComparison from "./pages/CountryComparison.jsx";
+import CountryDetails from "./pages/CountryDetails.jsx";
 
 function ComingSoon({ title }) {
   return (
@@ -16,14 +16,6 @@ function ComingSoon({ title }) {
       <p>This page is currently under development.</p>
       <Link to="/">Back to Explorer</Link>
     </main>
-  );
-}
-
-function CountryDetailsPlaceholder() {
-  const { code } = useParams();
-
-  return (
-    <ComingSoon title={`Country Details: ${code}`} />
   );
 }
 
@@ -47,7 +39,7 @@ export default function App() {
 
         <Route
           path="/country/:code"
-          element={<CountryDetailsPlaceholder />}
+          element={<CountryDetails />}
         />
 
         <Route
