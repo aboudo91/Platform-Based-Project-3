@@ -1,4 +1,4 @@
-const API_URL = "https://restcountries.com/v3.1";
+const API_URL = "https://pw-d20261017a29.plainwork-apps.workers.dev/v3.1";
 
 export async function getCountries() {
   const fields = [
