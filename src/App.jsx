@@ -7,6 +7,7 @@ import {
   useParams
 } from "react-router-dom";
 import CountryExplorer from "./pages/CountryExplorer.jsx";
+import CountryComparison from "./pages/CountryComparison.jsx";
 
 function ComingSoon({ title }) {
   return (
@@ -51,7 +52,7 @@ export default function App() {
 
         <Route
           path="/compare"
-          element={<ComingSoon title="Compare Countries" />}
+                  element={<CountryComparison />}
         />
 
         <Route
