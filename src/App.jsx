@@ -8,6 +8,7 @@ import {
 import CountryExplorer from "./pages/CountryExplorer.jsx";
 import CountryComparison from "./pages/CountryComparison.jsx";
 import CountryDetails from "./pages/CountryDetails.jsx";
+import SavedCountries from "./pages/SavedCountries.jsx";
 
 function ComingSoon({ title }) {
   return (
@@ -44,12 +45,12 @@ export default function App() {
 
         <Route
           path="/compare"
-                  element={<CountryComparison />}
+          element={<CountryComparison />}
         />
 
         <Route
           path="/saved"
-          element={<ComingSoon title="Saved Countries" />}
+          element={<SavedCountries />}
         />
 
         <Route

@@ -1,0 +1,246 @@
+.saved-page {
+    min-height: 100vh;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 60px 30px;
+    background: radial-gradient(
+        ellipse at top,
+        #1e3a5f 0%,
+        #0f172a 50%,
+        #080e1c 100%
+    );
+    color: #f8fafc;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+/* Page header */
+
+.saved-header {
+    margin-bottom: 50px;
+}
+
+.saved-label {
+    color: #60a5fa;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+.saved-header h1 {
+    font-size: clamp(36px, 6vw, 56px);
+    font-weight: 800;
+    letter-spacing: -2px;
+    margin: 18px 0;
+    color: #f8fafc;
+}
+
+.saved-header p {
+    color: #94a3b8;
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.saved-counter {
+    display: inline-block;
+    background: rgba(59, 130, 246, 0.12);
+    border: 1px solid rgba(96, 165, 250, 0.25);
+    color: #93c5fd;
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* Country grid */
+
+.saved-grid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit, minmax(240px, 1fr)
+    );
+    gap: 25px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Country cards */
+
+.saved-card {
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 18px;
+    padding: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease,
+                border-color 0.25s ease;
+}
+
+.saved-card:hover {
+    transform: translateY(-7px);
+    border-color: #60a5fa;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+}
+
+/* Country flags */
+
+.flag-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #0f172a;
+    border-radius: 12px;
+    height: 150px;
+    overflow: hidden;
+}
+
+.country-flag {
+    font-size: 90px;
+    line-height: 1;
+    transition: transform 0.3s ease;
+}
+
+.saved-card:hover .country-flag {
+    transform: scale(1.1);
+}
+
+/* Country information */
+
+.country-info {
+    padding: 20px 5px;
+    text-align: left;
+}
+
+.country-info h2 {
+    color: #f8fafc;
+    font-size: 25px;
+    font-weight: 700;
+    margin: 0 0 10px;
+}
+
+.country-info p {
+    color: #94a3b8;
+    font-size: 15px;
+    margin: 0;
+}
+
+/* Remove button */
+
+.card-footer {
+    border-top: 1px solid #334155;
+    padding-top: 18px;
+}
+
+.saved-page .remove-button {
+    width: 100%;
+    padding: 12px;
+    background: rgba(239, 68, 68, 0.1);
+    color: #fca5a5;
+    border: 1px solid rgba(239, 68, 68, 0.25);
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.saved-page .remove-button:hover {
+    background: #dc2626;
+    color: white;
+    border-color: #dc2626;
+}
+
+/* Empty state */
+
+.saved-empty {
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 50px 20px;
+    border: 2px dashed #334155;
+    border-radius: 20px;
+    background: rgba(30, 41, 59, 0.5);
+}
+
+.saved-empty span {
+    font-size: 60px;
+}
+
+.saved-empty h2 {
+    color: #f8fafc;
+    margin-top: 20px;
+}
+
+.saved-empty p {
+    color: #94a3b8;
+}
+
+/* Footer */
+
+.saved-footer {
+    color: #64748b;
+    font-size: 13px;
+    margin-top: 60px;
+    letter-spacing: 1px;
+}
+
+/* Mobile support */
+
+@media (max-width: 600px) {
+    .saved-page {
+        padding: 40px 20px;
+    }
+
+    .saved-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .saved-label {
+        letter-spacing: 2px;
+    }
+}
+
+.country-flag-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.saved-card:hover .country-flag-image {
+    transform: scale(1.05);
+}
+
+.saved-page .country-info p {
+    margin: 10px 0;
+}
+
+.saved-page .view-country-button,
+.saved-page .explore-button {
+    display: block;
+    background-color: #2563eb;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    padding: 12px;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    transition: background-color 0.2s ease;
+}
+
+.saved-page .view-country-button:hover,
+.saved-page .explore-button:hover {
+    background-color: #1d4ed8;
+}
+
+.saved-page .explore-button {
+    max-width: 200px;
+    margin: 25px auto 0;
+}
+
+.saved-grid {
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+}
